@@ -1,0 +1,10 @@
+//
+// Created by vat on 09/06/2026.
+//
+
+#ifndef ASYLUM_NEEDED_PLAYER_CLASS_HEADERS_H
+#define ASYLUM_NEEDED_PLAYER_CLASS_HEADERS_H
+
+#include "Schizophrenic.h"
+
+#endif //ASYLUM_NEEDED_PLAYER_CLASS_HEADERS_H

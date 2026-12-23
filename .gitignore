@@ -1,0 +1,5 @@
+cmake-build-*/
+.idea/
+generated_maps/
+map.dot
+*.exe
